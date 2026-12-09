@@ -19,10 +19,7 @@
     h1, h2 { color: var(--gold); line-height: 1.2; }
     h1 { margin: 0 0 20px; font-size: clamp(2rem, 8vw, 3.6rem); letter-spacing: 0.025em; }
     header p { max-width: 650px; margin: 0 auto; font-size: clamp(1.1rem, 4vw, 1.5rem); line-height: 1.4; }
-    .channel-menu { max-width: 680px; margin: 18px auto 22px; }
-    .channel-menu > .channel-button { width: 100%; font-family: inherit; cursor: pointer; }
     .channel-buttons { display: grid; gap: 10px; max-width: 680px; margin: 18px auto 22px; }
-    .channel-menu .channel-buttons { margin: 10px auto 0; }
     .channel-button { display: block; padding: 12px 16px; border: 1px solid rgba(255, 228, 160, 0.72); border-radius: 8px; background: rgba(16, 13, 10, 0.82); color: var(--gold); font-size: 1.15rem; text-decoration: none; }
     .channel-button:hover, .channel-button:focus-visible { background: rgba(255, 228, 160, 0.16); text-decoration: underline; }
     .original-footage { display: inline-block; margin: 4px auto 30px; padding: 10px 16px; color: var(--gold); font-size: 1.15rem; background: rgba(16, 13, 10, 0.72); border-radius: 6px; }
@@ -45,12 +42,8 @@
       <h1>BEYOND THE NOISE</h1>
       <p>SEEK THE TRUTH. QUESTION EVERYTHING. DOCUMENT EVERYTHING.</p>
     </header>
-    <nav class="channel-menu" aria-label="Truth videos">
-      <button class="channel-button" id="truth-videos-toggle" type="button" aria-expanded="false" aria-controls="truth-video-links">Truth Videos</button>
-      <div class="channel-buttons" id="truth-video-links" hidden>
-        <a class="channel-button" href="https://www.youtube.com/@awakesouls" target="_blank" rel="noopener noreferrer">Awake Souls — Jason Laufenberg</a>
-        <a class="channel-button" href="https://www.youtube.com/@thelimitlesschannel" target="_blank" rel="noopener noreferrer">Limitless — Ronnie Harris</a>
-      </div>
+    <nav class="channel-buttons" aria-label="Main navigation">
+      <a class="channel-button" href="truth-videos.html">Truth Videos</a>
     </nav>
     <p class="original-footage"><a href="https://www.youtube.com/watch?v=CC-BwG_zwMA" target="_blank" rel="noopener noreferrer">Watch original footage</a></p>
     <section class="research" aria-labelledby="research-title">
@@ -67,14 +60,5 @@
     </section>
     <footer><p>BEYOND THE NOISE</p></footer>
   </main>
-  <script>
-    const truthVideosToggle = document.getElementById("truth-videos-toggle");
-    const truthVideoLinks = document.getElementById("truth-video-links");
-    truthVideosToggle.addEventListener("click", () => {
-      const isExpanded = truthVideosToggle.getAttribute("aria-expanded") === "true";
-      truthVideosToggle.setAttribute("aria-expanded", String(!isExpanded));
-      truthVideoLinks.hidden = isExpanded;
-    });
-  </script>
 </body>
 </html>
