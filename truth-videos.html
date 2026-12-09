@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100d0a">
+  <meta name="description" content="Truth videos from Awake Souls and Limitless.">
+  <title>TRUTH VIDEOS | BEYOND THE NOISE</title>
+  <style>
+    :root { color-scheme: dark; --gold: #ffe4a0; --ink: #100d0a; --paper: #fff8e7; }
+    * { box-sizing: border-box; }
+    html { min-height: 100%; background: var(--ink); }
+    body { min-height: 100vh; margin: 0; color: var(--paper); background: transparent; font-family: Georgia, "Times New Roman", serif; text-align: center; line-height: 1.55; }
+    .video-background { position: fixed; inset: 0; z-index: 0; overflow: hidden; background: var(--ink); pointer-events: none; }
+    .video-background iframe { position: absolute; top: 50%; left: 50%; width: max(100vw, 177.78vh); height: max(100vh, 56.25vw); border: 0; transform: translate(-50%, -50%); }
+    .video-shade { position: fixed; inset: 0; z-index: 1; background: linear-gradient(to bottom, rgba(16, 13, 10, 0.58) 0%, rgba(16, 13, 10, 0.58) 68%, #100d0a 80%); pointer-events: none; }
+    main { position: relative; z-index: 2; width: min(100%, 900px); margin-inline: auto; padding: 28px 16px 20px; }
+    header { padding: 28px 16px; background: rgba(16, 13, 10, 0.64); border: 1px solid rgba(255, 228, 160, 0.28); border-radius: 8px; }
+    h1 { margin: 0; color: var(--gold); font-size: clamp(2rem, 8vw, 3.6rem); line-height: 1.2; letter-spacing: 0.025em; }
+    .channel-buttons { display: grid; gap: 12px; max-width: 680px; margin: 24px auto; }
+    .channel-button { display: block; padding: 14px 16px; border: 1px solid rgba(255, 228, 160, 0.72); border-radius: 8px; background: rgba(16, 13, 10, 0.88); color: var(--gold); font-size: 1.15rem; text-decoration: none; }
+    .channel-button:hover, .channel-button:focus-visible { background: rgba(255, 228, 160, 0.16); text-decoration: underline; }
+    .home-link { color: var(--gold); }
+    @media (prefers-reduced-motion: reduce) { .video-background { display: none; } body { background: var(--ink); } }
+  </style>
+</head>
+<body>
+  <div class="video-background" aria-hidden="true">
+    <iframe src="https://www.youtube.com/embed/CC-BwG_zwMA?autoplay=1&amp;mute=1&amp;playsinline=1&amp;loop=1&amp;playlist=CC-BwG_zwMA&amp;controls=0&amp;rel=0&amp;cc_load_policy=0" title="Clouds moving across the sun" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </div>
+  <div class="video-shade" aria-hidden="true"></div>
+  <main>
+    <header><h1>TRUTH VIDEOS</h1></header>
+    <nav class="channel-buttons" aria-label="Truth video channels">
+      <a class="channel-button" href="https://www.youtube.com/@awakesouls" target="_blank" rel="noopener noreferrer">Awake Souls Channel</a>
+      <a class="channel-button" href="https://www.youtube.com/@thelimitlesschannel" target="_blank" rel="noopener noreferrer">Limitless Channel</a>
+    </nav>
+    <p><a class="home-link" href="index.html">Back to Beyond the Noise</a></p>
+  </main>
+</body>
+</html>
