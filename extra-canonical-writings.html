@@ -10,8 +10,8 @@
     :root { color-scheme: dark; --gold: #ffe4a0; --ink: #100d0a; --paper: #fff8e7; }
     * { box-sizing: border-box; }
     body { position: relative; isolation: isolate; min-height: 100vh; margin: 0; padding: 28px 16px; color: var(--paper); background: var(--ink); font-family: Georgia, "Times New Roman", serif; text-align: center; line-height: 1.6; }
-    body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; background-image: linear-gradient(rgba(16, 13, 10, 0.62), rgba(16, 13, 10, 0.72)), url("enoch-throne-background.png"); background-position: center top; background-size: cover; background-repeat: no-repeat; }
-    main { width: min(100%, 760px); margin: 0 auto; }
+    body::before { content: ""; position: fixed; inset: 0; z-index: 0; pointer-events: none; background-image: linear-gradient(rgba(16, 13, 10, 0.62), rgba(16, 13, 10, 0.72)), url("enoch-throne-background.png"); background-position: center top; background-size: cover; background-repeat: no-repeat; }
+    main { position: relative; z-index: 1; width: min(100%, 760px); margin: 0 auto; }
     header, section, footer { padding: 22px 18px; border: 1px solid rgba(255, 228, 160, 0.32); border-radius: 8px; background: rgba(16, 13, 10, 0.82); backdrop-filter: blur(3px); }
     section, footer { margin-top: 16px; }
     h1, h2 { color: var(--gold); line-height: 1.25; }
@@ -59,4 +59,3 @@
       
     </section>
     <footer><a href="index.html">Back to Homepage</a></footer>
-
